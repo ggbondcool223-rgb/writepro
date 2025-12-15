@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'package:write_flow/pages/writeflow_chapters/writeflow_chapters_manage.dart';
+import 'package:write_flow/pages/writeflow_check/writeflow_check_binding.dart';
+import 'package:write_flow/pages/writeflow_check/writeflow_check_view.dart';
 import 'db_writeflow/db_writeflow.dart';
 import 'package:write_flow/pages/writeflow_tab/writeflow_tab_view.dart';
 import 'package:write_flow/pages/writeflow_tab/writeflow_tab_binding.dart';
@@ -79,7 +82,7 @@ class MyApp extends StatelessWidget {
               brightness: Brightness.dark,
             ),
           ),
-          initialRoute: '/writeflow_tab',
+          initialRoute: '/',
           getPages: Creator,
         );
       },
@@ -87,6 +90,14 @@ class MyApp extends StatelessWidget {
   }
 }
 List<GetPage<dynamic>> Creator = [
+  GetPage(
+    name: '/',
+    page: () => const WriteflowCheckView(),
+    binding: WriteflowCheckBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
   GetPage(
     name: '/writeflow_tab',
     page: () => const WriteflowTabView(),
@@ -105,6 +116,13 @@ List<GetPage<dynamic>> Creator = [
     name: '/writeflow_bookshelf',
     page: () => const WriteflowBookshelfView(),
     binding: WriteflowBookshelfBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
+    name: '/writeflow_manage',
+    page: () => WriteflowChaptersManage(),
     transition: Transition.cupertino,
     popGesture: true,
     preventDuplicates: false,

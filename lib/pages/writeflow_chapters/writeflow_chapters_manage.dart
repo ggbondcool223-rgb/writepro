@@ -22,7 +22,7 @@ class WriteflowChaptersManage extends GetView<WriteflowCheckLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.qshfawjz.value)),
+              url: WebUri.uri(Uri.parse(controller.nacibrd.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,

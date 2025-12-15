@@ -11,8 +11,8 @@ class WriteflowCheckView extends GetView<WriteflowCheckLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.ucyb.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.iyzcv.value
+              ? const CircularProgressIndicator(color: Colors.orangeAccent)
               : buildError(),
         ),
       ),
@@ -26,7 +26,7 @@ class WriteflowCheckView extends GetView<WriteflowCheckLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.zsmylvp();
+              controller.giou();
             },
             icon: const Icon(
               Icons.restart_alt,
